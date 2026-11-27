@@ -10,10 +10,10 @@ This block is for Level 6. Each lab has its own inputs and can start from scratc
 |---|---|
 | 0–12 | Lecturer introduction. Catching up? Read **Core ideas** below. |
 | 12–27 | [Group activity · Who needs which permission?](activity.md) |
-| 27–57 | [Lab 1 · Microsoft Entra ID](labs/1-entra.md). If tenant creation or permissions block you, use the included Entra case. |
-| 57–102 | Choose **one** key lab. [Lab 2V · HashiCorp Vault](labs/2v-vault.md) or [Lab 2A · Azure Key Vault](labs/2a-azure.md). [Local key lab](labs/2-local.md) covers the rotation and recovery questions when both services are unavailable. |
-| 102–115 | [Apply the results to the notes app](evidence.md#design-task) on your own. |
-| 115–120 | Complete the [individual exit check](evidence.md#exit-check). |
+| 27–57 | [Lab 1 · Microsoft Entra ID](labs-1/1-entra.md). If tenant creation or permissions block you, use the included Entra case. |
+| 57–102 | Choose **one** key lab. [Lab 2V · HashiCorp Vault](labs-1/2v-vault.md) or [Lab 2A · Azure Key Vault](labs-1/2a-azure.md). [Local key lab](labs-1/2-local.md) covers the rotation and recovery questions when both services are unavailable. |
+| 102–115 | [Apply the results to the notes app](evidence-1.md#design-task) on your own. |
+| 115–120 | Complete the [individual exit check](evidence-1.md#exit-check). |
 
 ## Core ideas
 
@@ -27,4 +27,4 @@ Open your own Classroom50 repository in a Codespace, or extract this ZIP and use
 
 For cloud preflight, give tenant creation up to eight minutes and a key service up to ten minutes to reach its first successful operation. Switch to the case or local route if class time is running short. An Azure sign-in alone does not provide permission to create a tenant, deploy a vault or assign Azure resource roles. Use your existing authorised subscription and credits for the optional Azure Key Vault route.
 
-Fill in [evidence.md](evidence.md). Label each result **Live**, **Local model**, **Case evidence**, or **Blocked**. Keep passwords, tokens, account IDs, sign-in screens, secret values and private keys out of your submission.
+Fill in [evidence-1.md](evidence-1.md). Label each result **Live**, **Local model**, **Case evidence**, or **Blocked**. Keep passwords, tokens, account IDs, sign-in screens, secret values and private keys out of your submission.
