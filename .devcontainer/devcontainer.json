@@ -1,7 +1,10 @@
 {
   "name": "College Secure Notes Block 2",
   "image": "mcr.microsoft.com/devcontainers/python:3.12-bookworm",
+  "forwardPorts": [5000],
   "portsAttributes": {
+    "5000": {"label": "College Secure Notes (private)", "onAutoForward": "notify"},
     "8200": {"label": "Vault loopback only", "onAutoForward": "ignore"}
-  }
+  },
+  "postCreateCommand": "python -m venv .venv && .venv/bin/pip install -r requirements.txt"
 }

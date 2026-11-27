@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>College Secure Notes</title></head>
+<body>
+<main>
+  <h1>College Secure Notes</h1>
+  <p>Sign-in mode: {{ auth_mode }}. Key backend: {{ backend }}.</p>
+  {% if user %}
+    <p>Signed in as {{ user.name }}.</p>
+    <form action="{{ url_for('logout') }}" method="post">
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      <button>Sign out of this app</button>
+    </form>
+    <h2>Your notes</h2>
+    <ul>
+      {% for note in notes %}
+        <li><a href="{{ url_for('read_note', note_id=note.id) }}">Note {{ note.id }}</a> ({{ note.backend }})</li>
+      {% else %}
+        <li>You have no notes yet.</li>
+      {% endfor %}
+    </ul>
+    <form action="{{ url_for('create_note') }}" method="post">
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      <label for="body">Fictional note, up to 120 UTF-8 bytes</label><br>
+      <textarea name="body" id="body" cols="42" rows="3" required></textarea><br>
+      <button>Encrypt and save</button>
+    </form>
+    <h2>Application configuration</h2>
+    <form action="{{ url_for('config_check') }}" method="post">
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      <button>Check the fictional configuration value</button>
+    </form>
+  {% elif auth_mode == "entra" %}
+    <p><a href="{{ url_for('entra_login') }}">Sign in with Microsoft Entra ID</a></p>
+  {% else %}
+    <p>Choose one fictional user for the local lab.</p>
+    <form action="{{ url_for('demo_login') }}" method="post">
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      <button name="person" value="Alex">Continue as Alex</button>
+      <button name="person" value="Sam">Continue as Sam</button>
+    </form>
+  {% endif %}
+</main>
+</body>
+</html>

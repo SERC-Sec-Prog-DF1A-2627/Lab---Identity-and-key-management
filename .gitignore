@@ -1,8 +1,9 @@
+.venv/
+.env
+instance/
 __pycache__/
 *.py[cod]
-.env
-.azure/
+*.db
 *.pem
 *.key
 *.token
-trial/
