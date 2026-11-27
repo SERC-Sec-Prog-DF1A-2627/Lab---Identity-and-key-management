@@ -6,7 +6,7 @@
 
 ### 1. Create or select your directory · 8 minutes
 
-1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com/) with your existing account. On **Entra ID → Overview → Manage tenants → Create**, look for **Microsoft Entra ID** (Workforce).
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com/) with your existing account. On **Entra ID → Overview → Manage tenants → Create**, look for **Microsoft Entra ID** (Workforce). (Try the [direct link](https://portal.azure.com/#view/Microsoft_AAD_IAM/SelectTenantType.ReactView) if you cannot find it.)
 2. If available and authorised, supply a fictional organisation name, a unique initial domain and the appropriate country or region. Review, create, then switch directories using the portal directory switcher. Verify the tenant name and initial domain in **Overview**. Use only your isolated test directory. An instructor-provided teaching tenant with delegated permissions also works.
 3. If you cannot create a tenant, users or app registrations there, record the short reason and switch to Route B. Microsoft restricts additional Workforce tenant creation to eligible paid customers. Organisation settings and delegated roles can also restrict the action. The class requires no paid sign-up or subscription transfer.
 
