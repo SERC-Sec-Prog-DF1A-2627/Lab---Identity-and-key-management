@@ -1,0 +1,7 @@
+{
+  "name": "College Secure Notes Block 2",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12-bookworm",
+  "portsAttributes": {
+    "8200": {"label": "Vault loopback only", "onAutoForward": "ignore"}
+  }
+}
